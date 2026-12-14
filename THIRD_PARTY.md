@@ -1,0 +1,7 @@
+# Third-party notices
+
+- **RetinaNet–BiFormer–CARAFE** supplies the reference architecture described by Chen et al., [The Journal of Supercomputing, 2026](https://doi.org/10.1007/s11227-026-08833-7). The Python implementation here is the project implementation used for the experiments.
+- **DEConv** follows the mathematical construction described by Chen et al. in [DEA-Net, IEEE Transactions on Image Processing, 2024](https://doi.org/10.1109/TIP.2024.3354108). See [the implementation provenance](literature/deconv_20261017/PROVENANCE.md).
+- **LSKNet** by Li et al. supplies the LSKblock used in the detail branch. The source snapshot is used through an adapter that extracts the class without its original framework imports. See [upstream](https://github.com/zcablii/LSKNet) and the [CC BY-NC 4.0 license](literature/small_object_modules_20261017/LSKNET_LICENSE.txt).
+- **DySample** by Liu et al. is included as an optional reference component of the shared model factory. See [upstream](https://github.com/tiny-smart/dysample) and its [MIT license](literature/small_object_modules_20261017/DYSAMPLE_LICENSE.txt).
+- **PKINet** by Cai et al. is included as an optional reference component. Two classes are loaded from the upstream snapshot, with a local adapter for the MMCV/MMEngine wrappers. See [upstream](https://github.com/NUST-Machine-Intelligence-Laboratory/PKINet) and its [Apache 2.0 license](literature/small_object_modules_20261017/PKINET_LICENSE.txt).

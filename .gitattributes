@@ -1,0 +1,3 @@
+* text=auto
+*.csv text eol=lf
+literature/small_object_modules_20261017/*_official.py -text
